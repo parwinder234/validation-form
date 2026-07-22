@@ -1,0 +1,35 @@
+*{
+    text-transform: capitalize;
+    color:black;
+    line-height: 20px;
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+}
+body{
+    box-sizing: border-box;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: antiquewhite;
+    
+    
+}
+#container{
+    height: 300px;
+    width:400px;
+    border:2px solid gainsboro;
+    box-shadow: 2px 2px 2px 2px grey;
+    background-color:white;
+    border-radius: 20px;
+    padding: 30px 30px;
+}
+button{ 
+    height: 30px;
+    width: 70px;
+border-radius: 10px;
+}
+input{
+    border-radius: 10px;
+}
